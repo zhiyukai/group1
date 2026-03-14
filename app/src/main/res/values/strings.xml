@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Group1</string>
+    <string name="start_create">开始生成</string>
+    <string name="start_creating">正在生成,请等待...</string>
+    <string name="video_desc">请用一句话描述你想生成的视频</string>
+    <string name="pic_upload">上传图片</string>
+    <string name="pic_uploading">正在上传...</string>
+    <string name="pic_upload_success">上传成功</string>
+    <string name="pic_upload_failed">上传失败</string>
+    <string name="pic_upload_no_select">未选择图片</string>
+    <string name="pic_upload_read_failed">图片读取失败</string>
+    <string name="pic_upload_config_key">请先配置IMGBB API Key</string>
+    <string name="energy_transform_start">启动能量转化</string>
+    <string name="trans">跳转</string>
+    <string name="cure_back">返回</string>
+    <string name="cure_title">心灵倾诉室</string>
+    <string name="cure_press_hint">长按倾诉</string>
+    <string name="cure_start">启动AI疗愈</string>
+    <string name="cure_footnote">豆包AI生成</string>
+    <string name="cure_dialog_title">情绪能量图谱解析</string>
+    <string name="cure_dialog_start">开始接受仪式</string>
+    <string name="cure_long_touch">长按语音</string>
+</resources>

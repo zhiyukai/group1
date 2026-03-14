@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="black_20">#33000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red_20">#33E060CF</color>
+    <color name="cure_text_primary">#2B2B2B</color>
+    <color name="cure_text_secondary">#4A4A4A</color>
+    <color name="cure_text_tertiary">#8A8A8A</color>
+    <color name="cure_mic_icon">#3F5E9A</color>
+    <color name="cure_dialog_title">#F6E7B3</color>
+    <color name="cure_dialog_button_text">#2D1B00</color>
+    <color name="status_bar">#0F2A30</color>
+</resources>

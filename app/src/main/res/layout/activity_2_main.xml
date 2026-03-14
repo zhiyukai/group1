@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+    <EditText
+        android:id="@+id/etInput"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@null"
+        android:hint="@string/video_desc"
+        android:inputType="textMultiLine"
+        android:maxLines="3"
+        android:singleLine="false"
+        android:textSize="16sp"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.media3.ui.PlayerView
+        android:id="@+id/playerView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/tvCreateVideo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/etInput" />
+
+    <TextView
+        android:id="@+id/tvCreateVideo"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@color/red_20"
+        android:gravity="center"
+        android:text="@string/start_create"
+        android:textSize="16dp"
+        app:layout_constraintBottom_toTopOf="@id/tvTiaoZhuan" />
+
+    <TextView
+        android:id="@+id/tvTiaoZhuan"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@color/red_20"
+        android:gravity="center"
+        android:text="@string/trans"
+        android:textSize="16dp"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
